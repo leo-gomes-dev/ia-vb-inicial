@@ -1,0 +1,12 @@
+{
+  "name": "projeto-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto base estruturado com documentação e governança para desenvolvimento com IA — IA NO CURSO (Leo Gomes Developer)",
+  "scripts": {
+    "dev": "echo \"Configure o script de desenvolvimento em frontend/ ou backend/ conforme docs/architecture/ARCHITECTURE.md\"",
+    "build": "echo \"Configure o script de build conforme a stack do projeto\"",
+    "test": "echo \"Configure os testes conforme docs/quality/TESTING-QA.md\"",
+    "lint": "echo \"Configure o lint conforme a stack do projeto\""
+  }
+}
