@@ -2,7 +2,7 @@
 
 Este documento é a **fonte central de regras inegociáveis** do projeto. Todo código gerado ou editado — por humanos ou por ferramentas de IA — deve respeitar integralmente estas diretrizes.
 
-> Para o fluxo operacional e a ordem de leitura da IA, consulte [`AGENTS.md`](./AGENTS.md) e [`docs/ai/AGENTS.md`](./docs/ai/AGENTS.md).
+> Para o fluxo operacional, guia de consulta e ordem de leitura da IA, consulte [`AGENTS.md`](./AGENTS.md).
 
 ## 1. Escopo e Requisitos
 

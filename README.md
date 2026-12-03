@@ -90,7 +90,6 @@ projeto-ia/
 │   ├── api/
 │   │   └── API.md
 │   ├── ai/
-│   │   ├── AGENTS.md
 │   │   ├── RAG.md
 │   │   ├── MCP-CONNECTION.md
 │   │   └── SKILLS.md
